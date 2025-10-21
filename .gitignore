@@ -1,0 +1,34 @@
+# Jupyter Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Datasets
+datasets/
+*.csv
+*.xlsx
+*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Modelos e cache
+*.joblib
+.cache/
